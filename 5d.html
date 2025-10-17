@@ -1,0 +1,70 @@
+DOCTYPE html>
+<html lang="en">
+<head>
+<!  <meta charset="UTF-8">
+  <title>CSS Box Model - Alternate Example</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #eef2f3;
+      padding: 30px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 40px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .box-model {
+      background-color: #ade8f4; /* Content */
+      padding: 30px;             /* Padding */
+      border: 4px solid #0077b6; /* Border */
+      margin: 40px 0;            /* Margin */
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    }
+
+    .explanation {
+      background-color: #ffffff;
+      border-left: 5px solid #0077b6;
+      padding: 20px;
+      margin-top: 20px;
+      font-size: 16px;
+      color: #444;
+    }
+
+    .label {
+      font-weight: bold;
+      color: #023e8a;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Understanding the CSS Box Model</h1>
+
+  <div class="container">
+
+    <div class="box-model">
+      <p>This is the content area inside the box.</p>
+    </div>
+
+    <div class="explanation">
+      <p><span class="label">Content:</span> The actual text or elements inside the box.</p>
+      <p><span class="label">Padding:</span> Space between content and border — set as <code>padding: 30px</code>.</p>
+      <p><span class="label">Border:</span> Surrounds content and padding — set as <code>border: 4px solid</code>.</p>
+      <p><span class="label">Margin:</span> Space outside the border — set as <code>margin: 40px 0</code>.</p>
+    </div>
+
+  </div>
+
+</body>
+</html>
+
